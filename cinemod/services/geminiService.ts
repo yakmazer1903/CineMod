@@ -2,7 +2,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { UserAnswers, MovieRecommendation, QuizOption } from "../types";
 import { QUIZ_QUESTIONS } from "../constants";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GOOGLE_API_KEY });
 
 export const getRecommendations = async (answers: UserAnswers): Promise<MovieRecommendation[]> => {
   
